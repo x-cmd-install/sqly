@@ -14,12 +14,12 @@ x install sqly
 
 ## Code insight
 
-Total: **73,860** lines of code across **353** files in the top 5 languages.
+Total: **73,859** lines of code across **353** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 49,804 | 10,346 | 5,753 | 246 |
-| Yaml | 16,972 | 1,652 | 1,134 | 90 |
+| Go | 49,799 | 10,343 | 5,753 | 246 |
+| Yaml | 16,976 | 1,650 | 1,134 | 90 |
 | Json | 5,422 | 0 | 0 | 3 |
 | Css | 606 | 40 | 97 | 2 |
 | Html | 341 | 0 | 0 | 12 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.1` (2026-12-03)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 21
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 573 · **Open PRs**: 2 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1521
+- **Releases**: 84 · **Merged PRs**: 574 · **Open PRs**: 2 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1524
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 7 | 36 | 2 | 1 | 0 | 48 |
-| last60d | 2026-10-09 | 7 | 45 | 2 | 1 | 0 | 63 |
-| 90d | 2026-09-09 | 10 | 79 | 2 | 2 | 0 | 110 |
-| last180d | 2026-06-11 | 45 | 353 | 2 | 94 | 0 | 611 |
-| 360d | 2025-12-13 | 55 | 438 | 2 | 385 | 0 | 766 |
-| last720d | 2024-12-18 | 66 | 501 | 2 | 393 | 0 | 1246 |
+| 30d | 2026-11-09 | 7 | 32 | 2 | 1 | 0 | 50 |
+| last60d | 2026-10-10 | 7 | 46 | 2 | 1 | 0 | 65 |
+| 90d | 2026-09-10 | 10 | 80 | 2 | 2 | 0 | 112 |
+| last180d | 2026-06-12 | 45 | 354 | 2 | 94 | 0 | 613 |
+| 360d | 2025-12-14 | 55 | 439 | 2 | 385 | 0 | 768 |
+| last720d | 2024-12-19 | 66 | 501 | 2 | 393 | 0 | 1248 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for sqly lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T09:46:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T09:36:38Z._
