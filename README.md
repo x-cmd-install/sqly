@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.1` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 21
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 574 · **Open PRs**: 2 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1524
+- **Releases**: 84 · **Merged PRs**: 577 · **Open PRs**: 2 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1531
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 32 | 2 | 1 | 0 | 50 |
-| last60d | 2026-10-11 | 7 | 46 | 2 | 1 | 0 | 65 |
-| 90d | 2026-09-11 | 10 | 80 | 2 | 2 | 0 | 112 |
-| last180d | 2026-06-13 | 45 | 354 | 2 | 94 | 0 | 613 |
-| 360d | 2025-12-15 | 55 | 439 | 2 | 385 | 0 | 768 |
-| last720d | 2024-12-20 | 66 | 501 | 2 | 393 | 0 | 1246 |
+| 30d | 2026-11-11 | 6 | 35 | 2 | 1 | 0 | 54 |
+| last60d | 2026-10-12 | 7 | 49 | 2 | 1 | 0 | 69 |
+| 90d | 2026-09-12 | 10 | 81 | 2 | 2 | 0 | 116 |
+| last180d | 2026-06-14 | 45 | 357 | 2 | 94 | 0 | 617 |
+| 360d | 2025-12-16 | 55 | 442 | 2 | 385 | 0 | 772 |
+| last720d | 2024-12-21 | 66 | 504 | 2 | 393 | 0 | 1253 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for sqly lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:56:15Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:38:26Z._
