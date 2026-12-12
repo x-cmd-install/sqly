@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 198 · **Forks**: 3 · **Open issues**: 396 · **Contributors**: 5
+- **Stars**: 199 · **Forks**: 3 · **Open issues**: 396 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 6 | 35 | 2 | 1 | 0 | 54 |
-| last60d | 2026-10-12 | 7 | 49 | 2 | 1 | 0 | 69 |
-| 90d | 2026-09-12 | 10 | 81 | 2 | 2 | 0 | 116 |
-| last180d | 2026-06-14 | 45 | 357 | 2 | 94 | 0 | 617 |
-| 360d | 2025-12-16 | 55 | 442 | 2 | 385 | 0 | 772 |
-| last720d | 2024-12-21 | 66 | 504 | 2 | 393 | 0 | 1253 |
+| 30d | 2026-11-12 | 6 | 35 | 2 | 1 | 0 | 54 |
+| last60d | 2026-10-13 | 7 | 49 | 2 | 1 | 0 | 69 |
+| 90d | 2026-09-13 | 10 | 81 | 2 | 2 | 0 | 116 |
+| last180d | 2026-06-15 | 45 | 357 | 2 | 94 | 0 | 617 |
+| 360d | 2025-12-17 | 55 | 442 | 2 | 385 | 0 | 772 |
+| last720d | 2024-12-22 | 66 | 504 | 2 | 393 | 0 | 1253 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for sqly lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:38:26Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:39:03Z._
