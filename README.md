@@ -14,15 +14,15 @@ x install sqly
 
 ## Code insight
 
-Total: **73,859** lines of code across **353** files in the top 5 languages.
+Total: **73,886** lines of code across **349** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 49,799 | 10,343 | 5,753 | 246 |
+| Go | 49,794 | 10,350 | 5,741 | 247 |
 | Yaml | 16,976 | 1,650 | 1,134 | 90 |
 | Json | 5,422 | 0 | 0 | 3 |
 | Css | 606 | 40 | 97 | 2 |
-| Html | 341 | 0 | 0 | 12 |
+| Sh | 362 | 161 | 61 | 7 |
 
 ## OpenSSF Scorecard
 
@@ -30,7 +30,7 @@ Overall score: **8.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/11 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 579 · **Open PRs**: 0 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1533
+- **Releases**: 84 · **Merged PRs**: 581 · **Open PRs**: 0 · **Closed issues**: 396 · **Open issues**: 0 · **Commits**: 1541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 35 | 0 | 1 | 0 | 38 |
-| last60d | 2026-10-14 | 7 | 49 | 0 | 1 | 0 | 64 |
-| 90d | 2026-09-14 | 10 | 83 | 0 | 2 | 0 | 110 |
-| last180d | 2026-06-16 | 45 | 359 | 0 | 94 | 0 | 616 |
-| 360d | 2025-12-18 | 55 | 444 | 0 | 385 | 0 | 774 |
-| last720d | 2024-12-23 | 66 | 505 | 0 | 393 | 0 | 1255 |
+| 30d | 2026-11-14 | 6 | 37 | 0 | 1 | 0 | 44 |
+| last60d | 2026-10-15 | 7 | 50 | 0 | 1 | 0 | 70 |
+| 90d | 2026-09-15 | 10 | 83 | 0 | 2 | 0 | 116 |
+| last180d | 2026-06-17 | 45 | 361 | 0 | 94 | 0 | 622 |
+| 360d | 2025-12-19 | 55 | 446 | 0 | 385 | 0 | 780 |
+| last720d | 2024-12-24 | 66 | 507 | 0 | 393 | 0 | 1261 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for sqly lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:38:11Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:24:15Z._

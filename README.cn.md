@@ -14,15 +14,15 @@ x install sqly
 
 ## 代码洞察
 
-合计: **73,859** 行代码（覆盖前 5 种语言、共 **353** 个文件）。
+合计: **73,886** 行代码（覆盖前 5 种语言、共 **349** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 49,799 | 10,343 | 5,753 | 246 |
+| Go | 49,794 | 10,350 | 5,741 | 247 |
 | Yaml | 16,976 | 1,650 | 1,134 | 90 |
 | Json | 5,422 | 0 | 0 | 3 |
 | Css | 606 | 40 | 97 | 2 |
-| Html | 341 | 0 | 0 | 12 |
+| Sh | 362 | 161 | 61 | 7 |
 
 ## OpenSSF Scorecard 评分
 
@@ -30,7 +30,7 @@ x install sqly
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/11 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -52,18 +52,18 @@ x install sqly
 
 ## 累计统计
 
-- **发布数**: 84 · **已合并 PR**: 579 · **开放 PR**: 0 · **已关闭 issue**: 396 · **开放 issue**: 0 · **提交数**: 1533
+- **发布数**: 84 · **已合并 PR**: 581 · **开放 PR**: 0 · **已关闭 issue**: 396 · **开放 issue**: 0 · **提交数**: 1541
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 35 | 0 | 1 | 0 | 38 |
-| last60d | 2026-10-14 | 7 | 49 | 0 | 1 | 0 | 64 |
-| 90d | 2026-09-14 | 10 | 83 | 0 | 2 | 0 | 110 |
-| last180d | 2026-06-16 | 45 | 359 | 0 | 94 | 0 | 616 |
-| 360d | 2025-12-18 | 55 | 444 | 0 | 385 | 0 | 774 |
-| last720d | 2024-12-23 | 66 | 505 | 0 | 393 | 0 | 1255 |
+| 30d | 2026-11-14 | 6 | 37 | 0 | 1 | 0 | 44 |
+| last60d | 2026-10-15 | 7 | 50 | 0 | 1 | 0 | 70 |
+| 90d | 2026-09-15 | 10 | 83 | 0 | 2 | 0 | 116 |
+| last180d | 2026-06-17 | 45 | 361 | 0 | 94 | 0 | 622 |
+| 360d | 2025-12-19 | 55 | 446 | 0 | 385 | 0 | 780 |
+| last720d | 2024-12-24 | 66 | 507 | 0 | 393 | 0 | 1261 |
 
 ## Release 资产
 
@@ -100,4 +100,4 @@ sqly 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T11:38:12Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T12:24:16Z._
