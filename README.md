@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 6 | 37 | 0 | 1 | 0 | 44 |
-| last60d | 2026-10-16 | 7 | 47 | 0 | 1 | 0 | 70 |
-| 90d | 2026-09-16 | 10 | 82 | 0 | 2 | 0 | 116 |
-| last180d | 2026-06-18 | 45 | 360 | 0 | 94 | 0 | 622 |
-| 360d | 2025-12-20 | 55 | 446 | 0 | 385 | 0 | 780 |
-| last720d | 2024-12-25 | 66 | 507 | 0 | 393 | 0 | 1261 |
+| 30d | 2026-11-16 | 6 | 35 | 0 | 1 | 0 | 44 |
+| last60d | 2026-10-17 | 7 | 47 | 0 | 1 | 0 | 70 |
+| 90d | 2026-09-17 | 10 | 82 | 0 | 2 | 0 | 116 |
+| last180d | 2026-06-19 | 45 | 360 | 0 | 94 | 0 | 622 |
+| 360d | 2025-12-21 | 55 | 446 | 0 | 385 | 0 | 780 |
+| last720d | 2024-12-26 | 66 | 507 | 0 | 393 | 0 | 1260 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for sqly lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:19:01Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:00:02Z._
