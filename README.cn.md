@@ -30,7 +30,7 @@ x install sqly
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/11 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -43,7 +43,7 @@ x install sqly
 ## 发布
 
 - **最新版本**: `v1.8.1` (2026-12-03)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 21 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install sqly
 
 ## 累计统计
 
-- **发布数**: 84 · **已合并 PR**: 581 · **开放 PR**: 0 · **已关闭 issue**: 396 · **开放 issue**: 0 · **提交数**: 1541
+- **发布数**: 84 · **已合并 PR**: 582 · **开放 PR**: 0 · **已关闭 issue**: 396 · **开放 issue**: 0 · **提交数**: 1542
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 23 | 0 | 1 | 0 | 41 |
-| last60d | 2026-10-24 | 7 | 45 | 0 | 1 | 0 | 68 |
-| 90d | 2026-09-24 | 9 | 71 | 0 | 2 | 0 | 104 |
-| last180d | 2026-06-26 | 45 | 359 | 0 | 94 | 0 | 534 |
-| 360d | 2025-12-28 | 55 | 446 | 0 | 385 | 0 | 780 |
-| last720d | 2025-01-02 | 66 | 507 | 0 | 393 | 0 | 1260 |
+| 30d | 2026-11-24 | 5 | 24 | 0 | 1 | 0 | 42 |
+| last60d | 2026-10-25 | 7 | 46 | 0 | 1 | 0 | 69 |
+| 90d | 2026-09-25 | 9 | 70 | 0 | 2 | 0 | 105 |
+| last180d | 2026-06-27 | 45 | 360 | 0 | 94 | 0 | 535 |
+| 360d | 2025-12-29 | 55 | 447 | 0 | 385 | 0 | 781 |
+| last720d | 2025-01-03 | 66 | 508 | 0 | 393 | 0 | 1261 |
 
 ## Release 资产
 
@@ -100,4 +100,4 @@ sqly 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T04:45:12Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T04:51:15Z._
