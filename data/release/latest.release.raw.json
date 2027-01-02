@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 13684605,
       "digest": "sha256:f4a4027e38355249fb83e395690e71d29e31664216f26f3b376e9279a9b740d3",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-12-24T15:03:32Z",
       "updated_at": "2026-12-24T15:03:33Z",
       "browser_download_url": "https://github.com/nao1215/sqly/releases/download/v1.8.3/sqly_1.8.3_linux_amd64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 13965330,
       "digest": "sha256:8f42dc4f45ce859e1d2d0915a18c11b2422122cd2c8176ee392fc1a45c85fd87",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-12-24T15:03:30Z",
       "updated_at": "2026-12-24T15:03:31Z",
       "browser_download_url": "https://github.com/nao1215/sqly/releases/download/v1.8.3/sqly_1.8.3_windows_amd64.zip"
